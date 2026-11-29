@@ -1,23 +1,23 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "cards": [
     {
-      "code": "s8",
-      "name": "8 of Swords",
+      "code": "w5",
+      "name": "5 of Wands",
       "upright": true,
-      "interpretation": "trapped, restricted, victimised, paralysed, helpless, powerless, imprisonment"
+      "interpretation": "conflict, competition, arguments, aggression, tension, rivals, clashes of ego"
     },
     {
-      "code": "w8",
-      "name": "8 of Wands",
-      "upright": true,
-      "interpretation": "movement, speed, progress, quick decisions, sudden changes, excitement"
+      "code": "18",
+      "name": "\u2169\u2167 The Moon, reversed",
+      "upright": false,
+      "interpretation": "fear, deception, anxiety, misunderstanding, misinterpretation, clarity, understanding"
     },
     {
-      "code": "p9",
-      "name": "9 of Pentacles",
+      "code": "1",
+      "name": "\u2160 The Magician",
       "upright": true,
-      "interpretation": "rewarded efforts, success, achievement, independence, leisure, material security, self-sufficiency"
+      "interpretation": "willpower, desire, being resourceful, skill, ability, concentration, manifestation"
     }
   ]
 }
