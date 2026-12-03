@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "cards": [
     {
-      "code": "3",
-      "name": "\u2162 The Empress",
+      "code": "w8",
+      "name": "8 of Wands",
       "upright": true,
-      "interpretation": "divine feminine, sensuality, fertility, nurturing, creativity, beauty, abundance, nature"
+      "interpretation": "movement, speed, progress, quick decisions, sudden changes, excitement"
     },
     {
-      "code": "s1",
-      "name": "Ace of Swords, reversed",
-      "upright": false,
-      "interpretation": "confusion, miscommunication, hostility, arguments, destruction, brutality"
+      "code": "c2",
+      "name": "2 of Cups",
+      "upright": true,
+      "interpretation": "unity, partnership, attraction, connection, close bonds, joining forces, mutual respect"
     },
     {
-      "code": "s14",
-      "name": "King of Swords",
+      "code": "13",
+      "name": "\u2169\u2162 Death",
       "upright": true,
-      "interpretation": "reason, authority, discipline, integrity, morality, serious, high standards, strict"
+      "interpretation": "transformation, endings, change, transition, letting go, release"
     }
   ]
 }
