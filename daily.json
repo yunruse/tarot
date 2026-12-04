@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "cards": [
     {
-      "code": "w8",
-      "name": "8 of Wands",
+      "code": "c8",
+      "name": "8 of Cups",
       "upright": true,
-      "interpretation": "movement, speed, progress, quick decisions, sudden changes, excitement"
+      "interpretation": "abandonment, walking away, letting go, searching for truth, leaving behind"
     },
     {
-      "code": "c2",
-      "name": "2 of Cups",
-      "upright": true,
-      "interpretation": "unity, partnership, attraction, connection, close bonds, joining forces, mutual respect"
+      "code": "18",
+      "name": "\u2169\u2167 The Moon, reversed",
+      "upright": false,
+      "interpretation": "fear, deception, anxiety, misunderstanding, misinterpretation, clarity, understanding"
     },
     {
-      "code": "13",
-      "name": "\u2169\u2162 Death",
-      "upright": true,
-      "interpretation": "transformation, endings, change, transition, letting go, release"
+      "code": "21",
+      "name": "\u2169\u2169\u2160 The World, reversed",
+      "upright": false,
+      "interpretation": "lack of closure, lack of achievement, feeling incomplete, emptiness"
     }
   ]
 }
