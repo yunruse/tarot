@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "cards": [
     {
-      "code": "c8",
-      "name": "8 of Cups",
+      "code": "c7",
+      "name": "7 of Cups",
       "upright": true,
-      "interpretation": "abandonment, walking away, letting go, searching for truth, leaving behind"
+      "interpretation": "choices, searching for purpose, illusion, fantasy, daydreaming, wishful thinking, indecision"
     },
     {
-      "code": "18",
-      "name": "\u2169\u2167 The Moon, reversed",
+      "code": "w4",
+      "name": "4 of Wands, reversed",
       "upright": false,
-      "interpretation": "fear, deception, anxiety, misunderstanding, misinterpretation, clarity, understanding"
+      "interpretation": "lack of support, instability, feeling unwelcome, transience, lack of roots, home conflict"
     },
     {
-      "code": "21",
-      "name": "\u2169\u2169\u2160 The World, reversed",
+      "code": "10",
+      "name": "\u2169 Wheel of Fortune, reversed",
       "upright": false,
-      "interpretation": "lack of closure, lack of achievement, feeling incomplete, emptiness"
+      "interpretation": "bad luck, lack of control, clinging to control, unwelcome changes, delays"
     }
   ]
 }
