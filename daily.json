@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "cards": [
     {
-      "code": "c7",
-      "name": "7 of Cups",
+      "code": "w14",
+      "name": "King of Wands",
       "upright": true,
-      "interpretation": "choices, searching for purpose, illusion, fantasy, daydreaming, wishful thinking, indecision"
+      "interpretation": "leadership, vision, big picture, taking control, daring decisions, boldness, optimism"
     },
     {
-      "code": "w4",
-      "name": "4 of Wands, reversed",
-      "upright": false,
-      "interpretation": "lack of support, instability, feeling unwelcome, transience, lack of roots, home conflict"
+      "code": "p5",
+      "name": "5 of Pentacles",
+      "upright": true,
+      "interpretation": "hardship, loss, isolation, feeling abandoned, adversity, struggle, unemployment, alienation, disgrace"
     },
     {
-      "code": "10",
-      "name": "\u2169 Wheel of Fortune, reversed",
-      "upright": false,
-      "interpretation": "bad luck, lack of control, clinging to control, unwelcome changes, delays"
+      "code": "s13",
+      "name": "Queen of Swords",
+      "upright": true,
+      "interpretation": "honest, independent, principled, fair, constructive criticism, objective, perceptive"
     }
   ]
 }
