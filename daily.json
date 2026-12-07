@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "cards": [
     {
-      "code": "w14",
-      "name": "King of Wands",
+      "code": "c10",
+      "name": "10 of Cups",
       "upright": true,
-      "interpretation": "leadership, vision, big picture, taking control, daring decisions, boldness, optimism"
+      "interpretation": "happiness, homecomings, fulfillment, emotional stability, security, domestic harmony"
     },
     {
-      "code": "p5",
-      "name": "5 of Pentacles",
+      "code": "s3",
+      "name": "3 of Swords",
       "upright": true,
-      "interpretation": "hardship, loss, isolation, feeling abandoned, adversity, struggle, unemployment, alienation, disgrace"
+      "interpretation": "heartbreak, separation, sadness, grief, sorrow, upset, loss, trauma, tears"
     },
     {
-      "code": "s13",
-      "name": "Queen of Swords",
-      "upright": true,
-      "interpretation": "honest, independent, principled, fair, constructive criticism, objective, perceptive"
+      "code": "12",
+      "name": "\u2169\u2161 The Hanged Man, reversed",
+      "upright": false,
+      "interpretation": "stalling, disinterest, stagnation, avoiding sacrifice, standstill, apathy"
     }
   ]
 }
