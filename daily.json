@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "cards": [
     {
-      "code": "6",
-      "name": "\u2165 The Lovers",
+      "code": "s10",
+      "name": "10 of Swords",
       "upright": true,
-      "interpretation": "love, unions, partnerships, relationships, choices, romance, balance, unity"
+      "interpretation": "ruin, failure, bitterness, collapse, exhaustion, dead end, victimization, betrayal"
     },
     {
-      "code": "p11",
-      "name": "Page of Pentacles, reversed",
+      "code": "s8",
+      "name": "8 of Swords, reversed",
       "upright": false,
-      "interpretation": "foolish, immature, irresponsible, lazy, underachiever, procrastinator, missed chances, poor prospects"
+      "interpretation": "freedom, release, taking control, survivor, facing fears, empowered, surrender"
     },
     {
-      "code": "w11",
-      "name": "Page of Wands, reversed",
-      "upright": false,
-      "interpretation": "hasty, impatient, lacking ideas, tantrums, laziness, boring, unreliable, distracted"
+      "code": "w4",
+      "name": "4 of Wands",
+      "upright": true,
+      "interpretation": "community, home, celebrations, reunions, parties, gatherings, stability, belonging"
     }
   ]
 }
