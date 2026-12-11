@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "cards": [
     {
-      "code": "s10",
-      "name": "10 of Swords",
+      "code": "6",
+      "name": "\u2165 The Lovers",
       "upright": true,
-      "interpretation": "ruin, failure, bitterness, collapse, exhaustion, dead end, victimization, betrayal"
+      "interpretation": "love, unions, partnerships, relationships, choices, romance, balance, unity"
     },
     {
-      "code": "s8",
-      "name": "8 of Swords, reversed",
+      "code": "c6",
+      "name": "6 of Cups, reversed",
       "upright": false,
-      "interpretation": "freedom, release, taking control, survivor, facing fears, empowered, surrender"
+      "interpretation": "stuck in past, moving forward, leaving home, independence"
     },
     {
-      "code": "w4",
-      "name": "4 of Wands",
-      "upright": true,
-      "interpretation": "community, home, celebrations, reunions, parties, gatherings, stability, belonging"
+      "code": "21",
+      "name": "\u2169\u2169\u2160 The World, reversed",
+      "upright": false,
+      "interpretation": "lack of closure, lack of achievement, feeling incomplete, emptiness"
     }
   ]
 }
