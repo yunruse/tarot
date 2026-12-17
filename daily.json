@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "cards": [
     {
-      "code": "s9",
-      "name": "9 of Swords",
+      "code": "20",
+      "name": "\u2169\u2169 Judgement",
       "upright": true,
-      "interpretation": "fear, anxiety, negativity, breaking point, despair, nightmares, isolation"
+      "interpretation": "self-evaluation, awakening, renewal, purpose, reflection, reckoning"
     },
     {
-      "code": "p2",
-      "name": "2 of Pentacles",
+      "code": "c7",
+      "name": "7 of Cups",
       "upright": true,
-      "interpretation": "balancing resources, adaptation, resourcefulness, flexibility, stretching resources"
+      "interpretation": "choices, searching for purpose, illusion, fantasy, daydreaming, wishful thinking, indecision"
     },
     {
-      "code": "p8",
-      "name": "8 of Pentacles, reversed",
+      "code": "12",
+      "name": "\u2169\u2161 The Hanged Man, reversed",
       "upright": false,
-      "interpretation": "lack of quality, rushed job, bad reputation, lack of motivation, mediocrity, laziness, low skill, dead-end job"
+      "interpretation": "stalling, disinterest, stagnation, avoiding sacrifice, standstill, apathy"
     }
   ]
 }
