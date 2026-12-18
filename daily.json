@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "cards": [
     {
-      "code": "20",
-      "name": "\u2169\u2169 Judgement",
+      "code": "w1",
+      "name": "Ace of Wands",
       "upright": true,
-      "interpretation": "self-evaluation, awakening, renewal, purpose, reflection, reckoning"
+      "interpretation": "inspiration, creative spark, new initiative, new passion, enthusiasm, energy"
     },
     {
-      "code": "c7",
-      "name": "7 of Cups",
-      "upright": true,
-      "interpretation": "choices, searching for purpose, illusion, fantasy, daydreaming, wishful thinking, indecision"
-    },
-    {
-      "code": "12",
-      "name": "\u2169\u2161 The Hanged Man, reversed",
+      "code": "c13",
+      "name": "Queen of Cups, reversed",
       "upright": false,
-      "interpretation": "stalling, disinterest, stagnation, avoiding sacrifice, standstill, apathy"
+      "interpretation": "insecurity, giving too much, overly-sensitive, needy, fragile, dependence, martyrdom"
+    },
+    {
+      "code": "7",
+      "name": "\u2166 The Chariot, reversed",
+      "upright": false,
+      "interpretation": "forceful, no direction, no control, powerless, aggression, obstacles"
     }
   ]
 }
