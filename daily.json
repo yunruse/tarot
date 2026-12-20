@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "cards": [
     {
-      "code": "w2",
-      "name": "2 of Wands",
+      "code": "p13",
+      "name": "Queen of Pentacles",
       "upright": true,
-      "interpretation": "planning, first steps, making decisions, leaving comfort, taking risks"
+      "interpretation": "generous, caring, nurturing, homebody, good business sense, practical, comforting, welcoming, sensible, luxurious"
     },
     {
-      "code": "11",
-      "name": "\u2169\u2160 Justice, reversed",
+      "code": "p11",
+      "name": "Page of Pentacles, reversed",
       "upright": false,
-      "interpretation": "injustice, retribution, dishonesty, corruption, dishonesty, unfairness, avoiding accountability"
+      "interpretation": "foolish, immature, irresponsible, lazy, underachiever, procrastinator, missed chances, poor prospects"
     },
     {
-      "code": "16",
-      "name": "\u2169\u2165 The Tower",
+      "code": "s12",
+      "name": "Knight of Swords",
       "upright": true,
-      "interpretation": "disaster, destruction, upheaval, trauma, sudden change, chaos"
+      "interpretation": "assertive, direct, impatient, intellectual, daring, focused, perfectionist, ambitious"
     }
   ]
 }
