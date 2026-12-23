@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "cards": [
     {
-      "code": "c3",
-      "name": "3 of Cups",
+      "code": "s1",
+      "name": "Ace of Swords",
       "upright": true,
-      "interpretation": "friendship, community, gatherings, celebrations, group events, social events"
+      "interpretation": "clarity, breakthrough, new idea, concentration, vision, force, focus, truth"
     },
     {
-      "code": "5",
-      "name": "\u2164 The Hierophant",
+      "code": "s6",
+      "name": "6 of Swords",
       "upright": true,
-      "interpretation": "tradition, social groups, conventionality, conformity, education, knowledge, beliefs"
+      "interpretation": "moving on, departure, leaving behind, distance, accepting lessons"
     },
     {
-      "code": "c14",
-      "name": "King of Cups",
+      "code": "s7",
+      "name": "7 of Swords",
       "upright": true,
-      "interpretation": "wise, diplomatic, balance between head and heart, devoted, advisor, counsellor"
+      "interpretation": "lies, trickery, scheming, strategy, resourcefulness, sneakiness, cunning"
     }
   ]
 }
