@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "cards": [
     {
-      "code": "s1",
-      "name": "Ace of Swords",
+      "code": "c5",
+      "name": "5 of Cups",
       "upright": true,
-      "interpretation": "clarity, breakthrough, new idea, concentration, vision, force, focus, truth"
+      "interpretation": "loss, grief, disappointment, sadness, mourning, discontent, feeling let down"
     },
     {
-      "code": "s6",
-      "name": "6 of Swords",
+      "code": "c3",
+      "name": "3 of Cups",
       "upright": true,
-      "interpretation": "moving on, departure, leaving behind, distance, accepting lessons"
+      "interpretation": "friendship, community, gatherings, celebrations, group events, social events"
     },
     {
-      "code": "s7",
-      "name": "7 of Swords",
+      "code": "w8",
+      "name": "8 of Wands",
       "upright": true,
-      "interpretation": "lies, trickery, scheming, strategy, resourcefulness, sneakiness, cunning"
+      "interpretation": "movement, speed, progress, quick decisions, sudden changes, excitement"
     }
   ]
 }
