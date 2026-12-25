@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "cards": [
     {
-      "code": "c5",
-      "name": "5 of Cups",
+      "code": "w9",
+      "name": "9 of Wands",
       "upright": true,
-      "interpretation": "loss, grief, disappointment, sadness, mourning, discontent, feeling let down"
+      "interpretation": "last stand, persistence, grit, resilience, perseverance, close to success, fatigue"
     },
     {
-      "code": "c3",
-      "name": "3 of Cups",
+      "code": "p2",
+      "name": "2 of Pentacles",
       "upright": true,
-      "interpretation": "friendship, community, gatherings, celebrations, group events, social events"
+      "interpretation": "balancing resources, adaptation, resourcefulness, flexibility, stretching resources"
     },
     {
-      "code": "w8",
-      "name": "8 of Wands",
-      "upright": true,
-      "interpretation": "movement, speed, progress, quick decisions, sudden changes, excitement"
+      "code": "s3",
+      "name": "3 of Swords, reversed",
+      "upright": false,
+      "interpretation": "healing, forgiveness, recovery, reconciliation, repressing emotions"
     }
   ]
 }
