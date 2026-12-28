@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "cards": [
     {
-      "code": "p13",
-      "name": "Queen of Pentacles",
+      "code": "1",
+      "name": "\u2160 The Magician",
       "upright": true,
-      "interpretation": "generous, caring, nurturing, homebody, good business sense, practical, comforting, welcoming, sensible, luxurious"
+      "interpretation": "willpower, desire, being resourceful, skill, ability, concentration, manifestation"
     },
     {
-      "code": "c11",
-      "name": "Page of Cups",
-      "upright": true,
-      "interpretation": "idealism, sensitivity, dreamer, naivete, innocence, inner child, head in the clouds"
+      "code": "15",
+      "name": "\u2169\u2164 The Devil, reversed",
+      "upright": false,
+      "interpretation": "independence, freedom, revelation, release, reclaiming power, reclaiming control"
     },
     {
-      "code": "p11",
-      "name": "Page of Pentacles",
+      "code": "s9",
+      "name": "9 of Swords",
       "upright": true,
-      "interpretation": "ambitious, diligent, goal oriented, planner, consistent, star student, studious, grounded, loyal, faithful, dependable"
+      "interpretation": "fear, anxiety, negativity, breaking point, despair, nightmares, isolation"
     }
   ]
 }
