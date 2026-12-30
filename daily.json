@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "cards": [
     {
-      "code": "w4",
-      "name": "4 of Wands",
+      "code": "7",
+      "name": "\u2166 The Chariot",
       "upright": true,
-      "interpretation": "community, home, celebrations, reunions, parties, gatherings, stability, belonging"
+      "interpretation": "success, ambition, determination, willpower, control, self-discipline, focus"
     },
     {
-      "code": "c6",
-      "name": "6 of Cups",
+      "code": "c14",
+      "name": "King of Cups",
       "upright": true,
-      "interpretation": "nostalgia, memories, familiarity, healing, comfort, sentimentality, pleasure"
+      "interpretation": "wise, diplomatic, balance between head and heart, devoted, advisor, counsellor"
     },
     {
-      "code": "w2",
-      "name": "2 of Wands, reversed",
+      "code": "13",
+      "name": "\u2169\u2162 Death, reversed",
       "upright": false,
-      "interpretation": "bad planning, overanalyzing, not taking action, playing it safe, avoiding risk"
+      "interpretation": "fear of change, repeating negative patterns, resisting change, stagnancy, decay"
     }
   ]
 }
