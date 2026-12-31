@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "cards": [
     {
-      "code": "7",
-      "name": "\u2166 The Chariot",
+      "code": "s11",
+      "name": "Page of Swords",
       "upright": true,
-      "interpretation": "success, ambition, determination, willpower, control, self-discipline, focus"
+      "interpretation": "curious, witty, chatty, communicative, inspired, vigilant, alert, mental agility"
+    },
+    {
+      "code": "p4",
+      "name": "4 of Pentacles",
+      "upright": true,
+      "interpretation": "possessiveness, insecurity, hoarding, stinginess, stability, security, savings, materialism, wealth, frugality, boundaries, guardedness"
     },
     {
       "code": "c14",
       "name": "King of Cups",
       "upright": true,
       "interpretation": "wise, diplomatic, balance between head and heart, devoted, advisor, counsellor"
-    },
-    {
-      "code": "13",
-      "name": "\u2169\u2162 Death, reversed",
-      "upright": false,
-      "interpretation": "fear of change, repeating negative patterns, resisting change, stagnancy, decay"
     }
   ]
 }
