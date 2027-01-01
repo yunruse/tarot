@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "cards": [
     {
-      "code": "s11",
-      "name": "Page of Swords",
+      "code": "s3",
+      "name": "3 of Swords",
       "upright": true,
-      "interpretation": "curious, witty, chatty, communicative, inspired, vigilant, alert, mental agility"
+      "interpretation": "heartbreak, separation, sadness, grief, sorrow, upset, loss, trauma, tears"
     },
     {
-      "code": "p4",
-      "name": "4 of Pentacles",
-      "upright": true,
-      "interpretation": "possessiveness, insecurity, hoarding, stinginess, stability, security, savings, materialism, wealth, frugality, boundaries, guardedness"
+      "code": "s7",
+      "name": "7 of Swords, reversed",
+      "upright": false,
+      "interpretation": "confession, conscience, regret, maliciousness, truth revealed"
     },
     {
-      "code": "c14",
-      "name": "King of Cups",
+      "code": "6",
+      "name": "\u2165 The Lovers",
       "upright": true,
-      "interpretation": "wise, diplomatic, balance between head and heart, devoted, advisor, counsellor"
+      "interpretation": "love, unions, partnerships, relationships, choices, romance, balance, unity"
     }
   ]
 }
