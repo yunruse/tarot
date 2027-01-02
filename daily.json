@@ -1,23 +1,23 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "cards": [
     {
-      "code": "s3",
-      "name": "3 of Swords",
+      "code": "s9",
+      "name": "9 of Swords",
       "upright": true,
-      "interpretation": "heartbreak, separation, sadness, grief, sorrow, upset, loss, trauma, tears"
+      "interpretation": "fear, anxiety, negativity, breaking point, despair, nightmares, isolation"
     },
     {
-      "code": "s7",
-      "name": "7 of Swords, reversed",
+      "code": "w11",
+      "name": "Page of Wands, reversed",
       "upright": false,
-      "interpretation": "confession, conscience, regret, maliciousness, truth revealed"
+      "interpretation": "hasty, impatient, lacking ideas, tantrums, laziness, boring, unreliable, distracted"
     },
     {
-      "code": "6",
-      "name": "\u2165 The Lovers",
+      "code": "c10",
+      "name": "10 of Cups",
       "upright": true,
-      "interpretation": "love, unions, partnerships, relationships, choices, romance, balance, unity"
+      "interpretation": "happiness, homecomings, fulfillment, emotional stability, security, domestic harmony"
     }
   ]
 }
